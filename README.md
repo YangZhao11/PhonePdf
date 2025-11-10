@@ -22,10 +22,10 @@ The following adjustments are made:
 - Shrank some diagrams
 - Long formulas were broke into multiple lines.
 
-### Licence
+### License
 
-The oringinal source is released under Creative Commons CC BY-NC-SA
-4.0 licence.
+The original source is released under Creative Commons CC BY-NC-SA
+4.0 license.
 
 ## Hatcher's Algebraic Topology
 `AT_index.info` contains index for Hatcher's [Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
