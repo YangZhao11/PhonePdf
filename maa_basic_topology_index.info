@@ -1,0 +1,70 @@
+% -*- mode: ps; coding: utf-8 -*-
+[/Title (Basic Topology) /Author (M.A. Armstrong) /DOCINFO pdfmark
+[/Title (Preface) /Page 8 /OUT pdfmark
+[/Count -6 /Title (Chapter 1 Introduction) /Page 12 /OUT pdfmark
+[/Title (1. Euler's theorem) /Page 12 /OUT pdfmark
+[/Title (2. Topological equivalence) /Page 15 /OUT pdfmark
+[/Title (3. Surfaces) /Page 19 /OUT pdfmark
+[/Title (4. Abstract spaces) /Page 23 /OUT pdfmark
+[/Title (5. A classification theorem) /Page 27 /OUT pdfmark
+[/Title (6. Topological invariants) /Page 30 /OUT pdfmark
+[/Count -4 /Title (Chapter 2 Continuity) /Page 38 /OUT pdfmark
+[/Title (1. Open and closed sets) /Page 38 /OUT pdfmark
+[/Title (2. Continuous functions) /Page 43 /OUT pdfmark
+[/Title (3. A space-filling curve) /Page 47 /OUT pdfmark
+[/Title (4. The Tietze extension theorem) /Page 49 /OUT pdfmark
+[/Count -6 /Title (Chapter 3 Compactness and connectedness) /Page 54 /OUT pdfmark
+[/Title (1. Closed bounded subsets of E^n) /Page 54 /OUT pdfmark
+[/Title (2. The Heine-Borel theorem) /Page 55 /OUT pdfmark
+[/Title (3. Properties of compact spaces) /Page 58 /OUT pdfmark
+[/Title (4. Product spaces) /Page 62 /OUT pdfmark
+[/Title (5. Connectedness) /Page 67 /OUT pdfmark
+[/Title (6. Joining points by paths) /Page 72 /OUT pdfmark
+[/Count -4 /Title (Chapter 4 Identification spaces) /Page 76 /OUT pdfmark
+[/Title (1. Constructing a Möbius strip) /Page 76 /OUT pdfmark
+[/Title (2. The identification topology) /Page 77 /OUT pdfmark
+[/Title (3. Topological groups) /Page 84 /OUT pdfmark
+[/Title (4. Orbit spaces) /Page 89 /OUT pdfmark
+[/Count -7 /Title (Chapter 5 The fundamental group) /Page 98 /OUT pdfmark
+[/Title (1. Homotopic maps) /Page 98 /OUT pdfmark
+[/Title (2. Construction of the fundamental group) /Page 103 /OUT pdfmark
+[/Title (3. Calculations) /Page 107 /OUT pdfmark
+[/Title (4. Homotopy type) /Page 114 /OUT pdfmark
+[/Title (5. The Brouwer fixed-point theorem) /Page 121 /OUT pdfmark
+[/Title (6. Separation of the plane) /Page 123 /OUT pdfmark
+[/Title (7. The boundary of a surface) /Page 126 /OUT pdfmark
+[/Count -6 /Title (Chapter 6 Triangulations) /Page 129 /OUT pdfmark
+[/Title (1. Triangulating spaces) /Page 129 /OUT pdfmark
+[/Title (2. Barycentric subdivision) /Page 135 /OUT pdfmark
+[/Title (3. Simplicial approximation) /Page 137 /OUT pdfmark
+[/Title (4. The edge group of a complex) /Page 141 /OUT pdfmark
+[/Title (5. Triangulating orbit spaces) /Page 150 /OUT pdfmark
+[/Title (6. Infinite complexes) /Page 153 /OUT pdfmark
+[/Count -5 /Title (Chapter 7 SurJaces) /Page 159 /OUT pdfmark
+[/Title (1. Classification) /Page 159 /OUT pdfmark
+[/Title (2. Triangulation and orientation) /Page 163 /OUT pdfmark
+[/Title (3. Euler characteristics) /Page 168 /OUT pdfmark
+[/Title (4. Surgery) /Page 171 /OUT pdfmark
+[/Title (5. Surface symbols) /Page 175 /OUT pdfmark
+[/Count -6 /Title (Chapter 8 Simplicial homology) /Page 182 /OUT pdfmark
+[/Title (1. Cycles and boundaries) /Page 182 /OUT pdfmark
+[/Title (2. Homology groups) /Page 185 /OUT pdfmark
+[/Title (3. Examples) /Page 188 /OUT pdfmark
+[/Title (4. Simplicial maps) /Page 193 /OUT pdfmark
+[/Title (5. Stellar subdivision) /Page 194 /OUT pdfmark
+[/Title (6. Invariance) /Page 197 /OUT pdfmark
+[/Count -5 /Title (Chapter 9 Degree and Lefschetz number) /Page 203 /OUT pdfmark
+[/Title (1. Maps of spheres) /Page 203 /OUT pdfmark
+[/Title (2. The Euler-Poincare formula) /Page 207 /OUT pdfmark
+[/Title (3. The Borsuk-Ulam theorem) /Page 210 /OUT pdfmark
+[/Title (4. The Lefschetz fixed-point theorem) /Page 214 /OUT pdfmark
+[/Title (5. Dimension) /Page 218 /OUT pdfmark
+[/Count -5 /Title (Chapter 10 Knots and covering spaces) /Page 221 /OUT pdfmark
+[/Title (1. Examples of knots) /Page 221 /OUT pdfmark
+[/Title (2. The knot group) /Page 224 /OUT pdfmark
+[/Title (3. Seifert surfaces) /Page 231 /OUT pdfmark
+[/Title (4. Covering spaces) /Page 235 /OUT pdfmark
+[/Title (5. The Alexander polynomial) /Page 242 /OUT pdfmark
+[/Title (Appendix: Generators and relations) /Page 248 /OUT pdfmark
+[/Title (Bibliography) /Page 251 /OUT pdfmark
+[/Title (Index) /Page 253 /OUT pdfmark

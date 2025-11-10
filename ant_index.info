@@ -1,0 +1,87 @@
+% -*- mode: ps; coding: utf-8 -*-
+[/Title (Algebraic Number Theory For Beginners) /Author (John Stillwell) /DOCINFO pdfmark
+[/Page 8 /View [/XYZ null null null] /Title (Contents) /OUT pdfmark
+[/Page 12 /View [/XYZ null null null] /Title (Preface) /OUT pdfmark
+[/Page 15 /View [/XYZ null null null] /Title (Acknowledgments) /OUT pdfmark
+[/Count -9 /Page 16 /View [/XYZ null null null] /Title (1 Euclidean Arithmetic) /OUT pdfmark
+[/Page 17 /View [/XYZ null null null] /Title (1.1 Divisors and Primes) /OUT pdfmark
+[/Page 20 /View [/XYZ null null null] /Title (1.2 The Form of the gcd) /OUT pdfmark
+[/Page 23 /View [/XYZ null null null] /Title (1.3 The Prime Divisor Property) /OUT pdfmark
+[/Page 25 /View [/XYZ null null null] /Title (1.4 Irrational Numbers) /OUT pdfmark
+[/Page 28 /View [/XYZ null null null] /Title (1.5 The Equation x2 − 2y2 = 1) /OUT pdfmark
+[/Page 30 /View [/XYZ null null null] /Title (1.6 Rings) /OUT pdfmark
+[/Page 34 /View [/XYZ null null null] /Title (1.7 Fields) /OUT pdfmark
+[/Page 37 /View [/XYZ null null null] /Title (1.8 Factors of Polynomials) /OUT pdfmark
+[/Page 39 /View [/XYZ null null null] /Title (1.9 Discussion) /OUT pdfmark
+[/Count -10 /Page 48 /View [/XYZ null null null] /Title (2 Diophantine Arithmetic) /OUT pdfmark
+[/Page 49 /View [/XYZ null null null] /Title (2.1 Rational versus Integer Solutions) /OUT pdfmark
+[/Page 51 /View [/XYZ null null null] /Title (2.2 Fermat’ s Last Theorem for Fourth) /OUT pdfmark
+[/Page 53 /View [/XYZ null null null] /Title (2.3 Sums of Two Squares) /OUT pdfmark
+[/Page 56 /View [/XYZ null null null] /Title (2.4 Gaussian Integers and Primes) /OUT pdfmark
+[/Page 58 /View [/XYZ null null null] /Title (2.5 Unique Gaussian Prime Factorization) /OUT pdfmark
+[/Page 60 /View [/XYZ null null null] /Title (2.6 Factorization of Sums of Two Squares) /OUT pdfmark
+[/Page 62 /View [/XYZ null null null] /Title (2.7 Gaussian Primes) /OUT pdfmark
+[/Page 63 /View [/XYZ null null null] /Title (2.8 Primes that Are Sums of Two Squares) /OUT pdfmark
+[/Page 65 /View [/XYZ null null null] /Title (2.9 The Equation y3=x2+2) /OUT pdfmark
+[/Page 68 /View [/XYZ null null null] /Title (2.10 Discussion) /OUT pdfmark
+[/Count -8 /Page 74 /View [/XYZ null null null] /Title (3 Quadratic Forms) /OUT pdfmark
+[/Page 75 /View [/XYZ null null null] /Title (3.1 Primes of the Form x2 + ky2) /OUT pdfmark
+[/Page 76 /View [/XYZ null null null] /Title (3.2 Quadratic Integers and Quadratic Forms) /OUT pdfmark
+[/Page 78 /View [/XYZ null null null] /Title (3.3 Quadratic Forms and Equivalence) /OUT pdfmark
+[/Page 81 /View [/XYZ null null null] /Title (3.4 Composition of Forms) /OUT pdfmark
+[/Page 83 /View [/XYZ null null null] /Title (3.5 Finite Abelian Groups) /OUT pdfmark
+[/Page 86 /View [/XYZ null null null] /Title (3.6 The Chinese Remainder Theorem) /OUT pdfmark
+[/Page 88 /View [/XYZ null null null] /Title (3.7 Additive Notation for Abelian Groups) /OUT pdfmark
+[/Page 89 /View [/XYZ null null null] /Title (3.8 Discussion) /OUT pdfmark
+[/Count -8 /Page 93 /View [/XYZ null null null] /Title (4 Rings and Fields) /OUT pdfmark
+[/Page 94 /View [/XYZ null null null] /Title (4.1 Integers and Fractions) /OUT pdfmark
+[/Page 97 /View [/XYZ null null null] /Title (4.2 Domains and Fields of Fractions) /OUT pdfmark
+[/Page 98 /View [/XYZ null null null] /Title (4.3 Polynomial Rings) /OUT pdfmark
+[/Page 101 /View [/XYZ null null null] /Title (4.4 Algebraic Number Fields) /OUT pdfmark
+[/Page 104 /View [/XYZ null null null] /Title (4.5 Field Extensions) /OUT pdfmark
+[/Page 108 /View [/XYZ null null null] /Title (4.6 The Integers of an Algebraic Number Field) /OUT pdfmark
+[/Page 111 /View [/XYZ null null null] /Title (4.7 An Equivalent Definition of Algebraic Integer) /OUT pdfmark
+[/Page 114 /View [/XYZ null null null] /Title (4.8 Discussion) /OUT pdfmark
+[/Count -7 /Page 119 /View [/XYZ null null null] /Title (5 Ideals) /OUT pdfmark
+[/Page 120 /View [/XYZ null null null] /Title (5.1 "Ideal Numbers") /OUT pdfmark
+[/Page 123 /View [/XYZ null null null] /Title (5.2 Ideals) /OUT pdfmark
+[/Page 126 /View [/XYZ null null null] /Title (5.3 Quotients and Homomorphisms) /OUT pdfmark
+[/Page 128 /View [/XYZ null null null] /Title (5.4 Noetherian Rings) /OUT pdfmark
+[/Page 131 /View [/XYZ null null null] /Title (5.5 Noether and the Ascending Chain Condition) /OUT pdfmark
+[/Page 134 /View [/XYZ null null null] /Title (5.6 Countable Sets) /OUT pdfmark
+[/Page 136 /View [/XYZ null null null] /Title (5.7 Discussion) /OUT pdfmark
+[/Count -7 /Page 141 /View [/XYZ null null null] /Title (6 Vector Spaces) /OUT pdfmark
+[/Page 142 /View [/XYZ null null null] /Title (6.1 Vector Space Basis and Dimension) /OUT pdfmark
+[/Page 145 /View [/XYZ null null null] /Title (6.2 Finite-Dimensional Vector Spaces) /OUT pdfmark
+[/Page 149 /View [/XYZ null null null] /Title (6.3 Linear Maps) /OUT pdfmark
+[/Page 151 /View [/XYZ null null null] /Title (6.4 Algebraic Numbers as Matrices) /OUT pdfmark
+[/Page 154 /View [/XYZ null null null] /Title (6.5 The Theorem of the Primitive Element) /OUT pdfmark
+[/Page 157 /View [/XYZ null null null] /Title (6.6 Algebraic Number Fields and Embeddings in C) /OUT pdfmark
+[/Page 159 /View [/XYZ null null null] /Title (6.7 Discussion) /OUT pdfmark
+[/Count -7 /Page 164 /View [/XYZ null null null] /Title (7 Determinant Theory) /OUT pdfmark
+[/Page 165 /View [/XYZ null null null] /Title (7.1 Axioms for the Determinant) /OUT pdfmark
+[/Page 168 /View [/XYZ null null null] /Title (7.2 Existence of the Determinant Function) /OUT pdfmark
+[/Page 171 /View [/XYZ null null null] /Title (7.3 Determinants and Linear Equations) /OUT pdfmark
+[/Page 174 /View [/XYZ null null null] /Title (7.4 Basis Independence) /OUT pdfmark
+[/Page 176 /View [/XYZ null null null] /Title (7.5 Trace and Norm of an Algebraic Number) /OUT pdfmark
+[/Page 179 /View [/XYZ null null null] /Title (7.6 Discriminant) /OUT pdfmark
+[/Page 183 /View [/XYZ null null null] /Title (7.7 Discussion) /OUT pdfmark
+[/Count -7 /Page 186 /View [/XYZ null null null] /Title (8 Modules) /OUT pdfmark
+[/Page 187 /View [/XYZ null null null] /Title (8.1 From Vector Spaces to Modules) /OUT pdfmark
+[/Page 189 /View [/XYZ null null null] /Title (8.2 Algebraic Number Fields and Their Integers) /OUT pdfmark
+[/Page 191 /View [/XYZ null null null] /Title (8.3 Integral Bases) /OUT pdfmark
+[/Page 194 /View [/XYZ null null null] /Title (8.4 Bases and Free Modules) /OUT pdfmark
+[/Page 197 /View [/XYZ null null null] /Title (8.5 Integers over a Ring) /OUT pdfmark
+[/Page 199 /View [/XYZ null null null] /Title (8.6 Integral Closure) /OUT pdfmark
+[/Page 201 /View [/XYZ null null null] /Title (8.7 Discussion) /OUT pdfmark
+[/Count -8 /Page 204 /View [/XYZ null null null] /Title (9 Ideals and Prime Factorization) /OUT pdfmark
+[/Page 205 /View [/XYZ null null null] /Title (9.1 To Divide Is to Contain) /OUT pdfmark
+[/Page 207 /View [/XYZ null null null] /Title (9.2 Prime Ideals) /OUT pdfmark
+[/Page 209 /View [/XYZ null null null] /Title (9.3 Products of Ideals) /OUT pdfmark
+[/Page 211 /View [/XYZ null null null] /Title (9.4 Prime Ideals in Algebraic Number Rings) /OUT pdfmark
+[/Page 212 /View [/XYZ null null null] /Title (9.5 Fractional Ideals) /OUT pdfmark
+[/Page 214 /View [/XYZ null null null] /Title (9.6 Prime Ideal Factorization) /OUT pdfmark
+[/Page 216 /View [/XYZ null null null] /Title (9.7 Invertibility and the Dedekind Property) /OUT pdfmark
+[/Page 219 /View [/XYZ null null null] /Title (9.8 Discussion) /OUT pdfmark
+[/Page 226 /View [/XYZ null null null] /Title (References) /OUT pdfmark
+[/Page 232 /View [/XYZ null null null] /Title (Index) /OUT pdfmark

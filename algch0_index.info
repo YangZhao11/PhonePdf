@@ -1,0 +1,77 @@
+% -*- mode: ps; coding: utf-8 -*-
+[/Title (Algebra: Chapter 0) /Author (Paolo Aluffi) /DOCINFO pdfmark
+[/Page 16 /View [/XYZ null null null] /Title (Preface to the second printing) /OUT pdfmark
+[/Page 18 /View [/XYZ null null null] /Title (Introduction) /OUT pdfmark
+[/Count -5 /Page 24 /View [/XYZ null null null] /Title (Chapter I. Preliminaries: Set theory and categories) /OUT pdfmark
+[/Page 24 /View [/XYZ null null null] /Title (  1. Naive set theory) /OUT pdfmark
+[/Page 31 /View [/XYZ null null null] /Title (  2. Functions between sets) /OUT pdfmark
+[/Page 41 /View [/XYZ null null null] /Title (  3. Categories) /OUT pdfmark
+[/Page 50 /View [/XYZ null null null] /Title (  4. Morphisms) /OUT pdfmark
+[/Page 54 /View [/XYZ null null null] /Title (  5. Universal properties) /OUT pdfmark
+[/Count -10 /Page 64 /View [/XYZ null null null] /Title (Chapter II. Groups, first encounter) /OUT pdfmark
+[/Page 64 /View [/XYZ null null null] /Title (  1. Definition of group) /OUT pdfmark
+[/Page 72 /View [/XYZ null null null] /Title (  2. Examples of groups) /OUT pdfmark
+[/Page 81 /View [/XYZ null null null] /Title (  3. The category Grp) /OUT pdfmark
+[/Page 87 /View [/XYZ null null null] /Title (  4. Group homomorphisms) /OUT pdfmark
+[/Page 93 /View [/XYZ null null null] /Title (  5. Free groups) /OUT pdfmark
+[/Page 102 /View [/XYZ null null null] /Title (  6. Subgroups) /OUT pdfmark
+[/Page 111 /View [/XYZ null null null] /Title (  7. Quotient groups) /OUT pdfmark
+[/Page 119 /View [/XYZ null null null] /Title (  8. Canonical decomposition and Lagrange’s theorem) /OUT pdfmark
+[/Page 131 /View [/XYZ null null null] /Title (  9. Group actions) /OUT pdfmark
+[/Page 138 /View [/XYZ null null null] /Title (  10. Group objects in categories) /OUT pdfmark
+[/Count -7 /Page 142 /View [/XYZ null null null] /Title (Chapter III. Rings and modules) /OUT pdfmark
+[/Page 142 /View [/XYZ null null null] /Title (  1. Definition of ring) /OUT pdfmark
+[/Page 152 /View [/XYZ null null null] /Title (  2. The category Ring) /OUT pdfmark
+[/Page 161 /View [/XYZ null null null] /Title (  3. Ideals and quotient rings) /OUT pdfmark
+[/Page 167 /View [/XYZ null null null] /Title (  4. Ideals and quotients: Remarks and examples. Prime and maximal ideals) /OUT pdfmark
+[/Page 179 /View [/XYZ null null null] /Title (  5. Modules over a ring) /OUT pdfmark
+[/Page 187 /View [/XYZ null null null] /Title (  6. Products, coproducts, etc., in R-Mod) /OUT pdfmark
+[/Page 197 /View [/XYZ null null null] /Title (  7. Complexes and homology) /OUT pdfmark
+[/Count -6 /Page 210 /View [/XYZ null null null] /Title (Chapter IV. Groups, second encounter) /OUT pdfmark
+[/Page 210 /View [/XYZ null null null] /Title (  1. The conjugation action) /OUT pdfmark
+[/Page 217 /View [/XYZ null null null] /Title (  2. The Sylow theorems) /OUT pdfmark
+[/Page 228 /View [/XYZ null null null] /Title (  3. Composition series and solvability) /OUT pdfmark
+[/Page 237 /View [/XYZ null null null] /Title (  4. The symmetric group) /OUT pdfmark
+[/Page 249 /View [/XYZ null null null] /Title (  5. Products of groups) /OUT pdfmark
+[/Page 257 /View [/XYZ null null null] /Title (  6. Finite abelian groups) /OUT pdfmark
+[/Count -6 /Page 266 /View [/XYZ null null null] /Title (Chapter V. Irreducibility and factorization in integral domains) /OUT pdfmark
+[/Page 267 /View [/XYZ null null null] /Title (  1. Chain conditions and existence of factorizations) /OUT pdfmark
+[/Page 274 /View [/XYZ null null null] /Title (  2. UFDs, PIDs, Euclidean domains) /OUT pdfmark
+[/Page 284 /View [/XYZ null null null] /Title (  3. Intermezzo: Zorn's lemma) /OUT pdfmark
+[/Page 290 /View [/XYZ null null null] /Title (  4. Unique factorization in polynomial rings) /OUT pdfmark
+[/Page 303 /View [/XYZ null null null] /Title (  5. Irreducibility of polynomials) /OUT pdfmark
+[/Page 314 /View [/XYZ null null null] /Title (  6. Further remarks and examples) /OUT pdfmark
+[/Count -7 /Page 328 /View [/XYZ null null null] /Title (Chapter VI. Linear algebra) /OUT pdfmark
+[/Page 328 /View [/XYZ null null null] /Title (  1. Free modules revisited) /OUT pdfmark
+[/Page 337 /View [/XYZ null null null] /Title (  2. Homomorphisms of free modules, I) /OUT pdfmark
+[/Page 350 /View [/XYZ null null null] /Title (  3. Homomorphisms of free modules, II) /OUT pdfmark
+[/Page 363 /View [/XYZ null null null] /Title (  4. Presentations and resolutions) /OUT pdfmark
+[/Page 372 /View [/XYZ null null null] /Title (  5. Classification of finitely generated modules over PIDs) /OUT pdfmark
+[/Page 382 /View [/XYZ null null null] /Title (  6. Linear transformations of a free module) /OUT pdfmark
+[/Page 394 /View [/XYZ null null null] /Title (  7. Canonical forms) /OUT pdfmark
+[/Count -7 /Page 408 /View [/XYZ null null null] /Title (Chapter VII. Fields) /OUT pdfmark
+[/Page 408 /View [/XYZ null null null] /Title (  1. Field extensions, I) /OUT pdfmark
+[/Page 423 /View [/XYZ null null null] /Title (  2. Algebraic closure, Nullstellensatz, and a little algebraic geometry) /OUT pdfmark
+[/Page 440 /View [/XYZ null null null] /Title (  3. Geometric impossibilities) /OUT pdfmark
+[/Page 451 /View [/XYZ null null null] /Title (  4. Field extensions, II) /OUT pdfmark
+[/Page 463 /View [/XYZ null null null] /Title (  5. Field extensions, III) /OUT pdfmark
+[/Page 477 /View [/XYZ null null null] /Title (  6. A little Galois theory) /OUT pdfmark
+[/Page 491 /View [/XYZ null null null] /Title (  7. Short march through applications of Galois theory) /OUT pdfmark
+[/Count -6 /Page 506 /View [/XYZ null null null] /Title (Chapter VIII. Linear algebra, reprise) /OUT pdfmark
+[/Page 506 /View [/XYZ null null null] /Title (  1. Preliminaries, reprise) /OUT pdfmark
+[/Page 523 /View [/XYZ null null null] /Title (  2. Tensor products and the Tor functors) /OUT pdfmark
+[/Page 538 /View [/XYZ null null null] /Title (  3. Base change) /OUT pdfmark
+[/Page 545 /View [/XYZ null null null] /Title (  4. Multilinear algebra) /OUT pdfmark
+[/Page 558 /View [/XYZ null null null] /Title (  5. Hom and duals) /OUT pdfmark
+[/Page 568 /View [/XYZ null null null] /Title (  6. Projective and injective modules and the Ext functors) /OUT pdfmark
+[/Count -9 /Page 582 /View [/XYZ null null null] /Title (Chapter IX. Homological algebra) /OUT pdfmark
+[/Page 583 /View [/XYZ null null null] /Title (  1. (Un)necessary categorical preliminaries) /OUT pdfmark
+[/Page 599 /View [/XYZ null null null] /Title (  2. Working in abelian categories) /OUT pdfmark
+[/Page 614 /View [/XYZ null null null] /Title (  3. Complexes and homology, again) /OUT pdfmark
+[/Page 628 /View [/XYZ null null null] /Title (  4. Cones and homotopies) /OUT pdfmark
+[/Page 639 /View [/XYZ null null null] /Title (  5. The homotopic category. Complexes of projectives and injectives) /OUT pdfmark
+[/Page 651 /View [/XYZ null null null] /Title (  6. Projective and injective resolutions and the derived category) /OUT pdfmark
+[/Page 664 /View [/XYZ null null null] /Title (  7. Derived functors) /OUT pdfmark
+[/Page 684 /View [/XYZ null null null] /Title (  8. Double complexes) /OUT pdfmark
+[/Page 703 /View [/XYZ null null null] /Title (  9. Further topics) /OUT pdfmark
+[/Page 722 /View [/XYZ null null null] /Title (Index) /OUT pdfmark

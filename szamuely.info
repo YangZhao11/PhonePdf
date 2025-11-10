@@ -1,0 +1,55 @@
+% -*- mode: ps; coding: utf-8 -*-
+% pdfcrop -bbox-even "118 115 543 745" -bbox-odd "75 115 500 745"
+[/Title (Galois Groups and Fundamental Groups) /Author (Tamas Szamuely) /DOCINFO pdfmark
+[/Page 3 /View [/XYZ null null null] /Title (Foreword) /OUT pdfmark
+[/Page 7 /View [/XYZ null null null] /Title (Contents) /OUT pdfmark
+[/Count -5 /Page 9 /View [/XYZ null null null] /Title (1 Galois Theory of Fields) /OUT pdfmark
+[/Page 9 /View [/XYZ null null null] /Title (1.1 Algebraic Field Extensions) /OUT pdfmark
+[/Page 12 /View [/XYZ null null null] /Title (1.2 Galois Extensions) /OUT pdfmark
+[/Page 17 /View [/XYZ null null null] /Title (1.3 Infinite Galois Extensions) /OUT pdfmark
+[/Page 24 /View [/XYZ null null null] /Title (1.4 Interlude on Category Theory) /OUT pdfmark
+[/Page 30 /View [/XYZ null null null] /Title (1.5 Finite Etale Algebras) /OUT pdfmark
+[/Count -7 /Page 37 /View [/XYZ null null null] /Title (2 Fundamental Groups in Topology) /OUT pdfmark
+[/Page 37 /View [/XYZ null null null] /Title (2.1 Covers) /OUT pdfmark
+[/Page 40 /View [/XYZ null null null] /Title (2.2 Galois Covers) /OUT pdfmark
+[/Page 44 /View [/XYZ null null null] /Title (2.3 The Monodromy Action) /OUT pdfmark
+[/Page 48 /View [/XYZ null null null] /Title (2.4 The Universal Cover) /OUT pdfmark
+[/Page 54 /View [/XYZ null null null] /Title (2.5 Locally Constant Sheaves and Their Classification) /OUT pdfmark
+[/Page 60 /View [/XYZ null null null] /Title (2.6 Local Systems) /OUT pdfmark
+[/Page 63 /View [/XYZ null null null] /Title (2.7 The Riemann–Hilbert Correspondence) /OUT pdfmark
+[/Count -6 /Page 73 /View [/XYZ null null null] /Title (3 Riemann Surfaces) /OUT pdfmark
+[/Page 73 /View [/XYZ null null null] /Title (3.1 Basic Concepts) /OUT pdfmark
+[/Page 75 /View [/XYZ null null null] /Title (3.2 Local Structure of Holomorphic Maps) /OUT pdfmark
+[/Page 79 /View [/XYZ null null null] /Title (3.3 Relation with Field Theory) /OUT pdfmark
+[/Page 85 /View [/XYZ null null null] /Title (3.4 The Absolute Galois Group of C(t)) /OUT pdfmark
+[/Page 90 /View [/XYZ null null null] /Title (3.5 An Alternate Approach: Patching Galois Covers) /OUT pdfmark
+[/Page 93 /View [/XYZ null null null] /Title (3.6 Topology of Riemann Surfaces) /OUT pdfmark
+[/Count -9 /Page 101 /View [/XYZ null null null] /Title (4 Fundamental Groups of Algebraic Curves) /OUT pdfmark
+[/Page 101 /View [/XYZ null null null] /Title (4.1 Background in Commutative Algebra) /OUT pdfmark
+[/Page 107 /View [/XYZ null null null] /Title (4.2 Curves over an Algebraically Closed Field) /OUT pdfmark
+[/Page 113 /View [/XYZ null null null] /Title (4.3 Affine Curves over a General Base Field) /OUT pdfmark
+[/Page 118 /View [/XYZ null null null] /Title (4.4 Proper Normal Curves) /OUT pdfmark
+[/Page 121 /View [/XYZ null null null] /Title (4.5 Finite Branched Covers of Normal Curves) /OUT pdfmark
+[/Page 126 /View [/XYZ null null null] /Title (4.6 The Algebraic Fundamental Group) /OUT pdfmark
+[/Page 130 /View [/XYZ null null null] /Title (4.7 The Outer Galois Action) /OUT pdfmark
+[/Page 136 /View [/XYZ null null null] /Title (4.8 Application to the Inverse Galois Problem) /OUT pdfmark
+[/Page 141 /View [/XYZ null null null] /Title (4.9 A Survey of Advanced Results) /OUT pdfmark
+[/Count -8 /Page 149 /View [/XYZ null null null] /Title (5 Fundamental Groups of Schemes) /OUT pdfmark
+[/Page 149 /View [/XYZ null null null] /Title (5.1 The Vocabulary of Schemes) /OUT pdfmark
+[/Page 158 /View [/XYZ null null null] /Title (5.2 Finite Etale Covers of Schemes) /OUT pdfmark
+[/Page 165 /View [/XYZ null null null] /Title (5.3 Galois Theory for Finite Etale Covers) /OUT pdfmark
+[/Page 172 /View [/XYZ null null null] /Title (5.4 The Algebraic Fundamental Group in the General Case) /OUT pdfmark
+[/Page 176 /View [/XYZ null null null] /Title (5.5 First Properties of the Fundamental Group) /OUT pdfmark
+[/Page 180 /View [/XYZ null null null] /Title (5.6 The Homotopy Exact Sequence and Applications) /OUT pdfmark
+[/Page 187 /View [/XYZ null null null] /Title (5.7 Structure Theorems for the Fundamental Group) /OUT pdfmark
+[/Page 197 /View [/XYZ null null null] /Title (5.8 The Abelianized Fundamental Group) /OUT pdfmark
+[/Count -7 /Page 211 /View [/XYZ null null null] /Title (6 Tannakian Fundamental Groups) /OUT pdfmark
+[/Page 211 /View [/XYZ null null null] /Title (6.1 Affine Group Schemes and Hopf Algebras) /OUT pdfmark
+[/Page 218 /View [/XYZ null null null] /Title (6.2 Categories of Comodules) /OUT pdfmark
+[/Page 226 /View [/XYZ null null null] /Title (6.3 Tensor Categories and the Tannaka–Krein Theorem) /OUT pdfmark
+[/Page 232 /View [/XYZ null null null] /Title (6.4 Second Interlude on Category Theory) /OUT pdfmark
+[/Page 236 /View [/XYZ null null null] /Title (6.5 Neutral Tannakian Categories) /OUT pdfmark
+[/Page 245 /View [/XYZ null null null] /Title (6.6 Differential Galois Groups) /OUT pdfmark
+[/Page 251 /View [/XYZ null null null] /Title (6.7 Nori's Fundamental Group Scheme) /OUT pdfmark
+[/Page 265 /View [/XYZ null null null] /Title (Bibliography) /OUT pdfmark
+[/Page 272 /View [/XYZ null null null] /Title (Index) /OUT pdfmark
