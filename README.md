@@ -51,6 +51,14 @@ gs -sDEVICE=pdfwrite -q -dBATCH -dNOPAUSE \
 
 ## Tools
 
+### cpdf
+
+cpdf can specify bounding box for different page ranges:
+
+``` shell
+cpdf -mediabox "108pt 95pt 385pt 595pt" Geometric\ Algebra\ for\ Physicists.pdf 2-7 AND -mediabox "110pt 143pt 385pt 595pt" 8-13 AND -mediabox "50pt 50pt 385pt 595pt"  14-32 AND -mediabox "110pt 143pt 385pt 595pt" 33-end -o crop.pdf
+```
+
 ### podofo
 podofobox can be used to modify the bounding box of a PDF file. It
 works nicely to crop out the margins of some files, so you can have
